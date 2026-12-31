@@ -57,12 +57,12 @@
 <table align="center">
   <tr>
     <td>
-      <img width="350" src="https://github-readme-stats.vercel.app/api?username=divyanshu-dj&show_icons=true&theme=radical&line_height=27" />
+      <img width="350" alt="Divyanshu’s GitHub stats" src="https://github-stats-extended.vercel.app/api?username=divyanshu-dj&show_icons=true&theme=radical&line_height=27" />
       <br/>
       <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=divyanshu-dj&theme=dark" /></a>
     </td>
     <td>
-      <img height="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshu-dj&hide=html,css,java,shaderlab,kotlin,hlsl&theme=radical" />
+      <img height="300" alt="Divyanshu’s most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=divyanshu-dj&hide=html,css,java,shaderlab,kotlin,hlsl&theme=radical" />
     </td>
   </tr>
 </table>

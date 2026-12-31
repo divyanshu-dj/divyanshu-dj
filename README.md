@@ -4,8 +4,6 @@
 
 I’m a **software engineer at [DevRev](https://github.com/devrev)**. I work across the stack, with a focus on backend systems and applied AI. I’m also a **LeetCode Knight** and finished in the **top 8 at HackRx 6.0**.
 
-That competitive streak shows up in my side projects, too. For my [Sudoku app](https://github.com/divyanshu-dj/Sudoku-Solver), I [benchmarked three C++ solvers](https://github.com/divyanshu-dj/Sudoku-Solver/blob/main/benchmarks/README.md) locally on **48,766 hard puzzles**. The fastest solved the entire set in **4.4 seconds**.
-
 [LinkedIn](https://www.linkedin.com/in/divyanshu-jha/) · [Email](mailto:jhadivyanshu@gmail.com) · [LeetCode](https://leetcode.com/u/jhadivyanshu042/) · [Codolio](https://codolio.com/profile/LowyWsRd)
 
 <details open>
